@@ -1,1 +1,10 @@
 @import "tailwindcss";
+
+@theme{
+  --color-red: bisque;
+  --font-style: "Isometra";
+}
+
+.btn-main{
+  @apply bg-amber-500 text-red p-2 rounded-lg hover:text-amber-500 hover:bg-red
+}
